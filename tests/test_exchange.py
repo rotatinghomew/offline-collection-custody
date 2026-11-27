@@ -8,7 +8,7 @@ from http.server import ThreadingHTTPServer
 
 import exchange
 
-EXPECTED_SOURCES = ('clock_anchors', 'collection', 'custody', 'field_labels', 'independent_evidence', 'intake', 'shifts')
+EXPECTED_SOURCES = ('clock_anchors', 'collection', 'custody', 'field_labels', 'independent_evidence', 'intake', 'reviewers', 'shifts')
 
 
 class SourcesTest(TestCase):
