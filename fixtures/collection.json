@@ -1,0 +1,62 @@
+[
+  {
+    "record": "EV-A",
+    "label": "L201",
+    "operator": "P26",
+    "device": "T-A",
+    "zone": "east",
+    "shift": "S-E",
+    "boot": "A1",
+    "anchor": "CLK-A",
+    "tick": 7120,
+    "uploaded": "2026-12-04T11:15:00Z"
+  },
+  {
+    "record": "EV-B",
+    "label": "L202",
+    "operator": "P26",
+    "device": "T-A",
+    "zone": "east",
+    "shift": "S-E",
+    "boot": "A1",
+    "anchor": "CLK-A",
+    "tick": 7290,
+    "uploaded": "2026-12-04T11:20:00Z"
+  },
+  {
+    "record": "EV-C",
+    "label": "L203",
+    "operator": "P27",
+    "device": "T-A",
+    "zone": "east",
+    "shift": "S-L",
+    "boot": "A2",
+    "anchor": null,
+    "tick": 10,
+    "uploaded": "2026-12-04T11:25:00Z"
+  },
+  {
+    "record": "EV-D",
+    "label": "L201",
+    "operator": "P28",
+    "device": "T-B",
+    "zone": "west",
+    "shift": "S-W",
+    "boot": "B1",
+    "anchor": "CLK-B",
+    "tick": 1120,
+    "uploaded": "2026-12-04T11:45:00Z"
+  },
+  {
+    "record": "EV-E",
+    "label": "L204",
+    "operator": "P27",
+    "device": "T-A",
+    "zone": "east",
+    "shift": "S-L",
+    "boot": "A1",
+    "anchor": "CLK-A",
+    "tick": 8020,
+    "uploaded": "2026-12-04T11:48:00Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "evidence": "EV-W1",
+    "record": "EV-B",
+    "observer": "station-duty",
+    "from_time": "2026-12-04T09:57:00Z",
+    "to_time": "2026-12-04T09:59:00Z",
+    "reported": "2026-12-04T12:05:00Z"
+  },
+  {
+    "evidence": "EV-W2",
+    "record": "EV-B",
+    "observer": "station-duty",
+    "from_time": "2026-12-04T10:00:00Z",
+    "to_time": "2026-12-04T10:01:00Z",
+    "reported": "2026-12-04T12:15:00Z"
+  }
+]

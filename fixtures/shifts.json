@@ -1,0 +1,26 @@
+[
+  {
+    "shift": "S-E",
+    "operator": "P26",
+    "device": "T-A",
+    "zone": "east",
+    "start": "2026-12-04T07:00:00Z",
+    "end": "2026-12-04T10:00:00Z"
+  },
+  {
+    "shift": "S-L",
+    "operator": "P27",
+    "device": "T-A",
+    "zone": "east",
+    "start": "2026-12-04T10:00:00Z",
+    "end": "2026-12-04T14:00:00Z"
+  },
+  {
+    "shift": "S-W",
+    "operator": "P28",
+    "device": "T-B",
+    "zone": "west",
+    "start": "2026-12-04T07:00:00Z",
+    "end": "2026-12-04T14:00:00Z"
+  }
+]

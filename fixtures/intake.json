@@ -1,0 +1,20 @@
+[
+  {
+    "label": "L201",
+    "arrived": "2026-12-04T11:00:00Z",
+    "received": "2026-12-04T11:32:00Z",
+    "station_operator": "store-9"
+  },
+  {
+    "label": "L203",
+    "arrived": "2026-12-04T11:03:00Z",
+    "received": null,
+    "station_operator": "store-9"
+  },
+  {
+    "label": "L204",
+    "arrived": "2026-12-04T11:37:00Z",
+    "received": null,
+    "station_operator": "store-9"
+  }
+]

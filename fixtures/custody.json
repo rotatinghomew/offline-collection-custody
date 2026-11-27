@@ -1,0 +1,18 @@
+[
+  {
+    "event": "CS1",
+    "target": "P26",
+    "target_type": "operator",
+    "kind": "shift-end",
+    "effective": "2026-12-04T10:00:00Z",
+    "learned_at": "2026-12-04T10:00:00Z"
+  },
+  {
+    "event": "CS2",
+    "target": "T-A",
+    "target_type": "device",
+    "kind": "lost",
+    "effective": "2026-12-04T10:12:00Z",
+    "learned_at": "2026-12-04T11:55:00Z"
+  }
+]
